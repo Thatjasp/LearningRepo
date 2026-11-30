@@ -1,4 +1,3 @@
-
 # Compiling CUDA Programs
 - Name: Jose Salinas
 - Course: CS-6370
