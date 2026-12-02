@@ -2,7 +2,7 @@
 // Course: CS 6370
 // Professor: Meilin Liu
 // Date: 10/28/2026
-// Project Name: Project 3 Reduce
+// Project Name: Project 4 Histogram
 
 #include <cstdlib>
 #include <iostream>

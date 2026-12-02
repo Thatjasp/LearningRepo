@@ -6,7 +6,7 @@
 - Project Name: Project 4 Histogram
 
 ## Histogram Program
-- To compile  ```nvcc histogram.cu -o histogram```
+- To compile  ```nvcc histogram.cu -o histogram -arch=sm_30```
 - To start program ```./histogram```
 - Prompting size of Thread Block
 - You will be given an option to use histogram alg with or without shared memory.
